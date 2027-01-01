@@ -42,8 +42,14 @@ DEPS = {
     "UnityEngine.dll": MODAPI_RAW + "UnityEngine.dll",
 }
 ROSLYN_DEPS = {
-    "Microsoft.CodeAnalysis.dll": NUGET + "microsoft.codeanalysis.common/4.8.0/microsoft.codeanalysis.common.4.8.0.nupkg:lib/net6.0/Microsoft.CodeAnalysis.dll",
-    "Microsoft.CodeAnalysis.CSharp.dll": NUGET + "microsoft.codeanalysis.csharp/4.8.0/microsoft.codeanalysis.csharp.4.8.0.nupkg:lib/net6.0/Microsoft.CodeAnalysis.CSharp.dll",
+    "Microsoft.CodeAnalysis.dll": (
+        NUGET + "microsoft.codeanalysis.common/4.8.0/microsoft.codeanalysis.common.4.8.0.nupkg",
+        "lib/net6.0/Microsoft.CodeAnalysis.dll",
+    ),
+    "Microsoft.CodeAnalysis.CSharp.dll": (
+        NUGET + "microsoft.codeanalysis.csharp/4.8.0/microsoft.codeanalysis.csharp.4.8.0.nupkg",
+        "lib/net6.0/Microsoft.CodeAnalysis.CSharp.dll",
+    ),
 }
 
 
@@ -59,10 +65,9 @@ def ensure_deps():
         if not target.is_file() or target.stat().st_size < 1024:
             log("downloading " + name)
             urllib.request.urlretrieve(url, target)
-    for name, spec in ROSLYN_DEPS.items():
+    for name, (url, inner) in ROSLYN_DEPS.items():
         target = ROSLYN / name
         if not target.is_file() or target.stat().st_size < 1024:
-            url, inner = spec.split(":")
             log("downloading " + name)
             tmp = BUILD / (name + ".nupkg")
             BUILD.mkdir(parents=True, exist_ok=True)
