@@ -110,6 +110,7 @@ def compile_assembly(System, Array, mca, csharp, assembly_name, sources, refs, o
         OutputKind.DynamicallyLinkedLibrary,
         optimization_level=OptimizationLevel.Release,
         platform=Platform.AnyCpu,
+        deterministic=True,
     )
     compilation = csharp.CSharpCompilation.Create(
         assembly_name,

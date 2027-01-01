@@ -3,6 +3,7 @@
   "version": "2.0.0.0",
   "compatible": "1.11b",
   "assemblyName": "Forest20Cap",
+  "author": "HunNingTuu",
   "category": "Multiplayer",
   "languages": ["EN", "ZH", "DE"],
   "name": {

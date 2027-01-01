@@ -4,9 +4,9 @@
   "compatible": "1.11b",
   "uniqueId": "Forest20Cap-2.0.0.0-7a14dc825772c590e374e63bc1ca99e9",
   "file": "Forest20Cap-2.0.0.0-7a14dc825772c590e374e63bc1ca99e9.mod",
-  "sha256": "822e97df0bee43f765624aa43361b1ea4fde4373263b4d3c52e70c3b96f05f03",
-  "size": 2894,
-  "dllSha256": "3dd478e26b305aea85959220b149f37e725719b642dc8711bbdc3b184b61056e",
+  "sha256": "325ca10f5fb79df0b7596c6907a8c449bf15d02f67a57ca32dac5568f5f04725",
+  "size": 2904,
+  "dllSha256": "d9993d527d84cd1c46b453d64e913fe5ccd049d20ee0f01b803fceb35a34f109",
   "entries": [
     {
       "tag": "AddMethod",
