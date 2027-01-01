@@ -1,0 +1,21 @@
+# Build outputs and caches
+build/
+__pycache__/
+*.pyc
+tools/libs/
+tools/stubs/*.dll
+
+# Local deployment (ModAPI binaries and game files are never committed)
+deploy/
+*.zip
+
+# Editor / OS
+.vs/
+*.suo
+*.user
+.DS_Store
+Thumbs.db
+
+# Keep the distributable .mod package and manifests in source control
+!dist/*.mod
+!dist/manifest.json

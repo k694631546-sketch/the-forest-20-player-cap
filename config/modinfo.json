@@ -1,0 +1,19 @@
+{
+  "id": "Forest20Cap",
+  "version": "1.0.0.0",
+  "compatible": "1.11b",
+  "assemblyName": "Forest20Cap",
+  "category": "Multiplayer",
+  "languages": ["EN", "ZH", "DE"],
+  "name": {
+    "EN": "Forest20Cap - 1-20 Player Multiplayer Cap",
+    "ZH": "Forest20Cap - 1-20 人多人上限调节器",
+    "DE": "Forest20Cap - 1-20 Spieler Multiplayer-Limit"
+  },
+  "description": {
+    "EN": "Break the vanilla 8-player lobby cap. Adjust host max players from 1 to 20 in-game (F8 panel or slider/presets), saved to %%LOCALAPPDATA%%/Forest20Cap/cap.cfg. Host/server owner only; requires ModAPI v2 and The Forest 1.11b. All sources open-source on GitHub. Warning: more than 12 players may cause lag or desync.",
+    "ZH": "突破原版 8 人联机上限，主机可在 1-20 人之间自由调节（F8 面板、滑块和快捷按钮），配置自动保存至 %%LOCALAPPDATA%%/Forest20Cap/cap.cfg。仅主机/房主使用，需 ModAPI v2 与《森林》1.11b。全部源码在 GitHub 开源。注意：超过 12 人可能卡顿或不同步。",
+    "DE": "Durchbricht das 8-Spieler-Limit: Host kann die maximale Spielerzahl zwischen 1 und 20 einstellen (F8-Panel), gespeichert in %%LOCALAPPDATA%%/Forest20Cap/cap.cfg. Nur für den Host, benötigt ModAPI v2 und The Forest 1.11b. Quellcode auf GitHub. Achtung: über 12 Spieler können Ruckler verursachen."
+  },
+  "buttons": []
+}

@@ -1,0 +1,32 @@
+name: Build and verify .mod
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install pythonnet
+        run: python -m pip install pythonnet==3.2.1
+      - name: Build primary .mod (1.11b)
+        run: python tools/build_mod.py
+      - name: Verify .mod
+        run: python tools/verify_mod.py dist/Forest20Cap-1.0.0.0-*.mod
+      - name: Build 1.12 variant
+        run: python tools/build_mod.py --compatible 1.12 --out dist/variants-1.12
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Forest20Cap-mod
+          path: |
+            dist/*.mod
+            dist/manifest.json
+            dist/variants-1.12/*.mod
+            dist/variants-1.12/manifest.json
