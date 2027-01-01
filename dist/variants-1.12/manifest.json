@@ -1,132 +1,22 @@
 {
   "id": "Forest20Cap",
-  "version": "1.0.0.0",
+  "version": "2.0.0.0",
   "compatible": "1.12",
-  "uniqueId": "Forest20Cap-1.0.0.0-a2df1f561892248e58cd7363b74e6bb0",
-  "file": "Forest20Cap-1.0.0.0-a2df1f561892248e58cd7363b74e6bb0.mod",
-  "sha256": "75d6f54074498edc0abb49a086c01bb24633b3424638951993aeb78c2f534efc",
-  "size": 5095,
-  "dllSha256": "b222a948fe5efc25da7d5a8b06a7fa2ce85b6264c96b1d0bc51b9c6e0f1fd32c",
+  "uniqueId": "Forest20Cap-2.0.0.0-3e11ebcddee005b0f41c8d9fefc19a44",
+  "file": "Forest20Cap-2.0.0.0-3e11ebcddee005b0f41c8d9fefc19a44.mod",
+  "sha256": "3a0c31c3cd0d0f538a1d66f031b248706a9833f42a23460c40a4997abe8d1197",
+  "size": 2894,
+  "dllSha256": "51c44fdde1eb2e12416fd167f1792e4e479d03ff3efc02a78eb8ea4024f15dd6",
   "entries": [
     {
       "tag": "AddMethod",
       "attrs": {
         "AssemblyName": "Assembly-CSharp",
         "TypeName": "CoopSteamNGUI",
-        "MethodName": "ConfigPath",
-        "ReturnType": "System.String",
-        "Path": "System.String Forest20Cap.CoopLobby::ConfigPath()",
-        "CheckSum": "4d32d7d711ae724767b5cef2cc5431e6"
-      }
-    },
-    {
-      "tag": "AddMethod",
-      "attrs": {
-        "AssemblyName": "Assembly-CSharp",
-        "TypeName": "CoopSteamNGUI",
-        "MethodName": "Clamp",
-        "ReturnType": "System.Int32",
-        "Path": "System.Int32 Forest20Cap.CoopLobby::Clamp(System.Int32)",
-        "CheckSum": "df725b3d73c4c806f4627936b3f70376"
-      }
-    },
-    {
-      "tag": "AddMethod",
-      "attrs": {
-        "AssemblyName": "Assembly-CSharp",
-        "TypeName": "CoopSteamNGUI",
-        "MethodName": "LoadCap",
-        "ReturnType": "System.Int32",
-        "Path": "System.Int32 Forest20Cap.CoopLobby::LoadCap(System.Int32)",
-        "CheckSum": "e4b7ee5ba747d9b76161925bee2c8583"
-      }
-    },
-    {
-      "tag": "AddMethod",
-      "attrs": {
-        "AssemblyName": "Assembly-CSharp",
-        "TypeName": "CoopSteamNGUI",
-        "MethodName": "SaveCap",
+        "MethodName": "ExpandPlayerCountOptions",
         "ReturnType": "System.Void",
-        "Path": "System.Void Forest20Cap.CoopLobby::SaveCap(System.Int32)",
-        "CheckSum": "fb42e9d18b87b94ccc6d443ece17f6b7"
-      }
-    },
-    {
-      "tag": "AddMethod",
-      "attrs": {
-        "AssemblyName": "Assembly-CSharp",
-        "TypeName": "CoopSteamNGUI",
-        "MethodName": "ApplyCap",
-        "ReturnType": "System.Void",
-        "Path": "System.Void Forest20Cap.CoopLobby::ApplyCap(System.Int32)",
-        "CheckSum": "fccbad0f3f72428ee73838aaf182fd02"
-      }
-    },
-    {
-      "tag": "AddMethod",
-      "attrs": {
-        "AssemblyName": "Assembly-CSharp",
-        "TypeName": "CoopSteamNGUI",
-        "MethodName": "OnGUI",
-        "ReturnType": "System.Void",
-        "Path": "System.Void Forest20Cap.CoopLobby::OnGUI()",
-        "CheckSum": "6aabadd4cf1972ba5d8508922186e68c"
-      }
-    },
-    {
-      "tag": "AddField",
-      "attrs": {
-        "AssemblyName": "Assembly-CSharp",
-        "TypeName": "CoopSteamNGUI",
-        "FieldType": "System.Boolean",
-        "FieldName": "s_panelVisible",
-        "Path": "System.Boolean Forest20Cap.CoopLobby::s_panelVisible",
-        "CheckSum": "62d55d232a6511163c9e05a9030f8c8b"
-      }
-    },
-    {
-      "tag": "AddField",
-      "attrs": {
-        "AssemblyName": "Assembly-CSharp",
-        "TypeName": "CoopSteamNGUI",
-        "FieldType": "System.Boolean",
-        "FieldName": "s_initialized",
-        "Path": "System.Boolean Forest20Cap.CoopLobby::s_initialized",
-        "CheckSum": "bbea3ccd5ce171fbbd5ace7dae0ecd49"
-      }
-    },
-    {
-      "tag": "AddField",
-      "attrs": {
-        "AssemblyName": "Assembly-CSharp",
-        "TypeName": "CoopSteamNGUI",
-        "FieldType": "System.Int32",
-        "FieldName": "s_requestedCap",
-        "Path": "System.Int32 Forest20Cap.CoopLobby::s_requestedCap",
-        "CheckSum": "074acba303a47063bba27e98c5f4b52b"
-      }
-    },
-    {
-      "tag": "AddField",
-      "attrs": {
-        "AssemblyName": "Assembly-CSharp",
-        "TypeName": "CoopSteamNGUI",
-        "FieldType": "System.Single",
-        "FieldName": "s_sliderValue",
-        "Path": "System.Single Forest20Cap.CoopLobby::s_sliderValue",
-        "CheckSum": "8d5aa721e7a88173a1e473251fcf410e"
-      }
-    },
-    {
-      "tag": "AddField",
-      "attrs": {
-        "AssemblyName": "Assembly-CSharp",
-        "TypeName": "CoopSteamNGUI",
-        "FieldType": "System.String",
-        "FieldName": "s_lastError",
-        "Path": "System.String Forest20Cap.CoopLobby::s_lastError",
-        "CheckSum": "bd30cf46e8349d269fa09e565544b2b2"
+        "Path": "System.Void Forest20Cap.CoopLobby::ExpandPlayerCountOptions()",
+        "CheckSum": "8df0f996ae2a0ab00c4d1941872c8bde"
       }
     },
     {
@@ -137,7 +27,7 @@
         "MethodName": "Awake",
         "Path": "System.Void Forest20Cap.CoopLobby::Awake()",
         "Priority": "0",
-        "CheckSum": "080ad908ad95938f4926586a29c4ca01"
+        "CheckSum": "6c67c5590281b9e4e3c481a310cceb8d"
       }
     },
     {
@@ -148,7 +38,7 @@
         "MethodName": "GetHostPlayersMax",
         "Path": "System.Int32 Forest20Cap.CoopLobby::GetHostPlayersMax()",
         "Priority": "0",
-        "CheckSum": "0d5dd51c2ac271b671110821d446d16c"
+        "CheckSum": "3b258989b4efb16f69a1f1e7fcd5f569"
       }
     },
     {

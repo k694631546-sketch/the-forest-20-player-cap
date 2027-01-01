@@ -2,23 +2,21 @@
 // Forest20Cap in The Forest 1.11b / 1.12 (Assembly-CSharp.dll).
 // NO game code is included or redistributed; these stubs contain no logic.
 
+using System.Collections.Generic;
 using UnityEngine;
-
-public class UIInput
-{
-    public int characterLimit;
-}
 
 public class UIPopupList
 {
+    public List<string> items;
+    public List<object> itemData;
     public string value { get; set; }
+    public void AddItem(string item) { }
 }
 
 public class CoopSteamNGUI : MonoBehaviour
 {
     public class LobbySetupScreen
     {
-        public UIInput _gameNameInput;
         public UIPopupList _playerCountInput;
     }
 
@@ -27,12 +25,4 @@ public class CoopSteamNGUI : MonoBehaviour
 
     protected virtual void Awake() { }
     public virtual int GetHostPlayersMax() { return 8; }
-}
-
-namespace TheForest.Utils
-{
-    public static class GameSetup
-    {
-        public static bool IsMpServer { get { return false; } }
-    }
 }

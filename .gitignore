@@ -7,6 +7,7 @@ tools/stubs/*.dll
 
 # Local deployment (ModAPI binaries and game files are never committed)
 deploy/
+backup_game_before_test/
 *.zip
 
 # Editor / OS

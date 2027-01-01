@@ -93,6 +93,17 @@ def main():
     manifest = json.loads((mod_file.parent / "manifest.json").read_text(encoding="utf-8"))
     config_status = enable_in_config(modapi_dir, manifest["id"], manifest["version"])
 
+    game_path = ""
+    try:
+        import winreg
+        key = winreg.OpenKey(winreg.HKEY_LOCAL_MACHINE, r"SOFTWARE\Valve\Steam")
+        steam_dir = winreg.QueryValueEx(key, "InstallPath")[0]
+        candidate = Path(steam_dir) / "steamapps" / "common" / "The Forest"
+        if (candidate / "TheForest.exe").is_file():
+            game_path = str(candidate)
+    except Exception:
+        pass
+
     report = {
         "modapiDir": str(modapi_dir),
         "modFile": str(dest),
@@ -101,8 +112,14 @@ def main():
         "version": manifest["version"],
         "sha256": manifest["sha256"],
         "configStatus": config_status,
-        "gameDetected": False,
-        "note": "The Forest itself is not installed in this environment; launch ModAPI.exe after installing the game via Steam.",
+        "gameDetected": bool(game_path),
+        "gamePath": game_path,
+        "note": (
+            "The Forest detected at " + game_path + ". "
+            "For a ModAPI v1 (BaseModLib) installation, use tools/inject_live.py to inject directly."
+            if game_path else
+            "The Forest was not detected; install it via Steam and launch ModAPI.exe."
+        ),
     }
     (modapi_dir / "forest20cap-deploy.json").write_text(
         json.dumps(report, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
