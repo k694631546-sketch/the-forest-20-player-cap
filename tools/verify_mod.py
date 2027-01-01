@@ -4,6 +4,7 @@
 Usage: python tools/verify_mod.py path/to/Forest20Cap-*.mod
 """
 
+import glob as globlib
 import sys
 from pathlib import Path
 
@@ -15,7 +16,12 @@ def main():
     if len(sys.argv) != 2:
         print("usage: verify_mod.py <file.mod>", file=sys.stderr)
         return 2
-    mod_path = Path(sys.argv[1]).resolve()
+    raw_arg = sys.argv[1]
+    matches = sorted(globlib.glob(raw_arg)) if any(c in raw_arg for c in "*?[") else [raw_arg]
+    if not matches:
+        print("not found:", raw_arg, file=sys.stderr)
+        return 2
+    mod_path = Path(matches[0]).resolve()
     if not mod_path.is_file():
         print("not found:", mod_path, file=sys.stderr)
         return 2
